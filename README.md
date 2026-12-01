@@ -97,7 +97,8 @@ textures, high-detail architectural CGI, no unnecessary
 decorations or furniture.
 ```
 
-# Output: <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2458dd34-5d84-460c-8228-28d07d81db4e" />
+# Output: 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2458dd34-5d84-460c-8228-28d07d81db4e" />
 
 
 ## Comparison Report – Example 1
@@ -156,7 +157,8 @@ high-detail science-fiction environment, realistic lighting
 and depth.
 ```
 
-# Output: <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4a6bda07-e280-47d5-b4bd-bfff4e8e81b5" />
+# Output: 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4a6bda07-e280-47d5-b4bd-bfff4e8e81b5" />
 
 ## Comparison Report – Example 2
 
